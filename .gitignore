@@ -1,0 +1,9 @@
+**/target/
+**/node_modules/
+**/dist/
+.idea/
+.env
+.env.*
+!.env.example
+*.log
+$download
